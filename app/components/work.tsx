@@ -28,10 +28,10 @@ const projects = [
   },
   {
     title: "Online Store",
-    tech: "Next.js · Node.js · MongoDB · Tailwind CSS",
+    tech: "Next.js · Node.js · Tailwind CSS",
     points: [
       "A shopping site where you can browse products, add them to a cart and check out.",
-      "Users can sign up and log in (using JWT), and there's an admin page to add or edit products.",
+      "Users can sign up and log in, and there's an admin page to add or edit products.",
       "Works well on phones too, and loads fast thanks to server-side rendering and optimised images.",
     ],
   },

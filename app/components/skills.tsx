@@ -14,7 +14,7 @@ const skillGroups = [
   },
   {
     name: "Databases",
-    skills: ["PostgreSQL", "Supabase", "MongoDB", "Mongoose"],
+    skills: ["PostgreSQL", "Supabase"],
   },
   {
     name: "Cloud & hosting",
@@ -22,7 +22,7 @@ const skillGroups = [
   },
   {
     name: "Tools I use",
-    skills: ["Git", "GitHub", "VS Code", "Postman", "Figma"],
+    skills: ["Git", "GitHub", "VS Code", "Figma"],
   },
 ];
 
