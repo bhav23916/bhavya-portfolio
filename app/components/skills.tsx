@@ -6,7 +6,7 @@ const skillGroups = [
   },
   {
     name: "Backend",
-    skills: ["Node.js", "Express", "REST APIs", "WebSockets", "Google OAuth"],
+    skills: ["Node.js", "Express", "REST APIs", "WebSockets"],
   },
   {
     name: "Android",
@@ -14,11 +14,15 @@ const skillGroups = [
   },
   {
     name: "Databases",
-    skills: ["PostgreSQL", "Supabase"],
+    skills: ["PostgreSQL", "Supabase", "Supabase Auth"],
   },
   {
     name: "Cloud & hosting",
-    skills: ["Cloudflare Pages", "Cloudflare R2", "Render", "Vercel"],
+    skills: ["Cloudflare Pages", "Cloudflare R2", "AWS S3 SDK", "Render", "Vercel"],
+  },
+  {
+    name: "Security",
+    skills: ["Google OAuth", "AES-GCM encryption"],
   },
   {
     name: "Tools I use",
