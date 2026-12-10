@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bhavya Sharma - Resume</title>
+<style>
+  @page { size: Letter; margin: 0.45in 0.55in; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.32;
+    color: #111;
+  }
+  a { color: #111; text-decoration: none; }
+  h1 { font-size: 21pt; margin: 0; text-align: center; letter-spacing: 0.5px; }
+  .contact { text-align: center; font-size: 9.3pt; margin-top: 3px; }
+  h2 {
+    font-size: 11pt;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    border-bottom: 1px solid #111;
+    margin: 12px 0 5px;
+    padding-bottom: 1px;
+  }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .entry { margin-bottom: 7px; }
+  .entry:last-child { margin-bottom: 0; }
+  .sub { font-style: italic; }
+  ul { margin: 2px 0 0; padding-left: 17px; }
+  li { margin-bottom: 1.5px; }
+  .skills p { margin: 0 0 2px; }
+</style>
+</head>
+<body>
+
+<h1>BHAVYA SHARMA</h1>
+<div class="contact">
+  Jodhpur, India &middot; Open to relocation to Canada &nbsp;|&nbsp; +91 83061 14849 &nbsp;|&nbsp;
+  <a href="mailto:bhav23916@gmail.com">bhav23916@gmail.com</a> &nbsp;|&nbsp;
+  <a href="https://github.com/bhav23916">github.com/bhav23916</a> &nbsp;|&nbsp;
+  <a href="https://phonebridge.in">phonebridge.in</a>
+</div>
+
+<h2>Education</h2>
+<div class="entry">
+  <div class="row"><b>Jodhpur Institute of Engineering &amp; Technology (JIET)</b><span>Jodhpur, India</span></div>
+  <div class="row"><span class="sub">B.Tech in Computer Science &amp; Engineering (Artificial Intelligence &amp; Machine Learning) &middot; CGPA: 8.0/10</span><span>Expected Apr 2028</span></div>
+  <ul><li>Awarded the <b>TFWS Scholarship</b>, a 100% tuition fee waiver</li></ul>
+</div>
+
+<h2>Experience</h2>
+<div class="entry">
+  <div class="row"><b>Founder &amp; Solo Developer, PhoneBridge</b><span>Aug 2026 &ndash; Present</span></div>
+  <div class="row"><span class="sub">Parental control app &middot; phonebridge.in</span><span>Jodhpur, India</span></div>
+  <ul>
+    <li>Designed, built and launched a <b>parental control app</b> on my own, letting parents monitor and manage their child&rsquo;s Android phone from a web dashboard; reached <b>20+ users in the first week</b> after launch</li>
+    <li>Developed the native Android app in <b>Kotlin</b> and the backend in <b>TypeScript/Node.js</b>, with <b>REST APIs</b> and an HTML/CSS/JavaScript dashboard</li>
+    <li>Engineered real-time device telemetry (battery, network, screen state, online status) over <b>WebSockets</b>, with automatic reconnection across Wi-Fi and mobile data</li>
+    <li>Implemented secure 6-digit device pairing and <b>Google OAuth via Supabase</b>, with data stored in <b>PostgreSQL</b></li>
+    <li>Encrypted stored media with <b>AES-GCM</b> on <b>Cloudflare R2</b>; deployed the web app on <b>Cloudflare Pages</b> and the real-time API on <b>Render</b></li>
+    <li>Added privacy safeguards (on-device indicators whenever mic, camera or screen tools run) and drafted a privacy notice under India&rsquo;s <b>DPDP Act 2023</b>; Play Store release upcoming</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b>Full-Stack Web Development Intern</b><span>May 2026</span></div>
+  <div class="row"><span class="sub">JIET Jodhpur (on-campus internship)</span><span>Jodhpur, India</span></div>
+  <ul>
+    <li>Built three web applications in a 3-week program: a to-do list app, a personal portfolio and an e-commerce site</li>
+    <li>E-commerce site built with <b>Next.js, Node.js, MongoDB and Tailwind CSS</b>: product catalogue, cart and checkout, <b>JWT</b> login and an admin panel for managing products</li>
+  </ul>
+</div>
+
+<h2>Projects</h2>
+<div class="entry">
+  <div class="row"><b>Agent Payment &amp; Collection System</b> <span>Client Project</span></div>
+  <ul>
+    <li>Built a finance-management platform for a client with a <b>multi-level agent hierarchy</b> and <b>role-based access control</b>; each agent collects payments through auto-generated <b>UPI QR codes</b></li>
+    <li>Built a <b>super-admin dashboard</b> that shows collections across the whole agent network in one place</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b>FestPe: Cashless College Fest Payments</b><span>In progress</span></div>
+  <ul>
+    <li>Building a platform to <b>replace paper coupons</b> at college fests: students buy digital coupons via <b>UPI</b> paid directly to the college account, and stalls redeem them by <b>QR scan</b></li>
+    <li>Tracks every redemption per vendor so organizers can settle with stalls accurately</li>
+  </ul>
+</div>
+<div class="entry">
+  <div class="row"><b>ScholarShelf: Founder</b><span>Sept 2025</span></div>
+  <ul>
+    <li>Founded and ran a website for reselling used JEE/NEET preparation books, making exam material more affordable for students</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<div class="skills">
+  <p><b>Languages:</b> Kotlin, TypeScript, JavaScript, HTML, CSS</p>
+  <p><b>Frameworks &amp; Backend:</b> React, Next.js, Tailwind CSS, Node.js, Express, Android SDK, REST APIs, WebSockets</p>
+  <p><b>Databases, Cloud &amp; Tools:</b> PostgreSQL, Supabase, MongoDB, Cloudflare (Pages, R2), Render, Vercel, Git, GitHub, Postman, Figma</p>
+  <p><b>Security &amp; Payments:</b> Google OAuth, JWT, AES-GCM encryption, role-based access control, UPI/QR payment flows</p>
+</div>
+
+</body>
+</html>
